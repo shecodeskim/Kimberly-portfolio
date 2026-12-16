@@ -81,9 +81,7 @@ I am a Software Development graduate interested in software development, cloud c
 ## Contact
 
 - **Email:** kimberlyadriel6@gmail.com
-- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/kimberlyadriel-3a39972b8)
-- **GitHub:** [My GitHub Profile](https://github.com/)
-
+  
 ## Live Website
 
 Coming soon!
